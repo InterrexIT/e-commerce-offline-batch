@@ -30,4 +30,11 @@ class AllStyles {
     fontWeight: FontWeight.w400,
     color: Colors.black,
   );
+
+    static final bodyTextStyle = TextStyle(
+    fontSize: AllSizes.small,
+    fontFamily: 'Poppins',
+    fontWeight: FontWeight.w400,
+    color: Colors.black,
+  );
 }
